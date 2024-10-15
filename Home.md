@@ -2,7 +2,7 @@
 
 Seja bem-vindo à wiki do Menus Manager!
 
-Este projeto tem como objetivo o estudo de aplicações back-end na disciplina Desenvolvimento de Aplicações Back-End do curso de Tecnologias em Sistemas para Internet da UTFPR.
+O Menus Manager é um sistema web para gerenciamento de cardápios, que visa facilitar a escolha de itens do menu em restaurantes, deixando-a mais rápida e prática, além de diminuir o consumo de folhas de papel ao imprimir cardápios.
 
 Saiba mais sobre o projeto acessando o(s) link(s):
 
