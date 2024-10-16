@@ -1,5 +1,7 @@
 # Sobre o Menus Manager
 
+Link para apresentação em vídeo: [https://youtu.be/Er2v6QyzWeQ](https://youtu.be/Er2v6QyzWeQ)
+
 ### Tema do Sistema:
 O Menus Manager é uma solução para o gerenciamento de menus em restaurantes no formato de software web, com o intuito de simplificar o processo de escolha de itens disponíveis no cardápio do dia. A ideia do software é que não seja necessário imprimir novos cardápios sempre que um item mudar, e que não seja necessário levar os cardápios até as mesas, sendo que poderão ser acessados de forma remota.
 
