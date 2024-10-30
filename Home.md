@@ -7,5 +7,6 @@ O Menus Manager é um sistema web para gerenciamento de cardápios, que visa fac
 Saiba mais sobre o projeto acessando o(s) link(s):
 
 - [Sobre](https://github.com/Rian1432/Menus-manager/wiki/Sobre)
+- [Diagrama de atividades](https://github.com/Rian1432/Menus-manager/wiki/Diagrama-de-atividades)
 
 
