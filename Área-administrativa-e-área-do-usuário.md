@@ -1,0 +1,1 @@
+Link para explicação em vídeo: [https://youtu.be/6yRzZHGSkM0](https://youtu.be/6yRzZHGSkM0)
