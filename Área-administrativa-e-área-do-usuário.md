@@ -13,6 +13,6 @@ Após o login o Administrador é redirecionado para a página inicial que é pro
 
 ### Área do Cliente
 
-O cliente vai acessar por meio link com o número da mesa, sendo direcionado pra página inicial do cliente.
+O cliente vai acessar por meio de um link com o número da mesa, sendo direcionado pra página inicial do cliente.
 
 ![image](https://github.com/user-attachments/assets/790a263d-c56d-4863-85fa-51e92e0bb6ff)
